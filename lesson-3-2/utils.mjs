@@ -1,5 +1,5 @@
 export function isPrime(n) {
-  if (n < 2) {
+  if (n < 2 || !Number.isInteger(n)) {
     return false;
   }
   if (n === 2 || n === 3) {
@@ -50,20 +50,27 @@ export function formatPKR(Paisa) {
     style: 'currency',
     currency: 'PKR',
     maximumFractionDigits: 2,
+    minimumFractionDigits: 2,
   });
-  return formatter.format(Paisa / 100);
+  let res = formatter.format(Paisa / 100);
+  res = res.replace(/\u00A0/g, ' ');
+  return res;
 }
 
 //console.log(formatPKR(500000000));
 
 export function capitalizeWords(text) {
-  return text.replace(/\w\S*/g, (word) => {
+  let res = text.replace(/\w\S*/g, (word) => {
     let left = ['a', 'the', 'an', 'of', 'at', 'is', 'am', 'are'];
     if (!left.includes(word.toLowerCase())) {
       return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
-    }
+    } 
     return word.toLowerCase();
   });
+  if (res.length > 0) {
+    res = res.charAt(0).toUpperCase() + res.slice(1);
+  }
+  return res;
 }
 
 //console.log(capitalizeWords('loRD oF THE riNgs'));
