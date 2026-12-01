@@ -1,4 +1,5 @@
 export function isPrime(n) {
+  //pure: doesn't change any number, and always returns the same output for the same input
   if (n < 2 || !Number.isInteger(n)) {
     return false;
   }
@@ -22,6 +23,7 @@ export function isPrime(n) {
 //console.log(isPrime(25));
 
 export function fizzBuzz(n) {
+  //pure: doesn't change any number, and always returns the same output for the same input
   let res = [];
   for (let i = 1; i <= n; i++) {
     if (i % 3 === 0 && i % 5 === 0) {
@@ -40,12 +42,14 @@ export function fizzBuzz(n) {
 //console.log(fizzBuzz(15));
 
 export function clamp(n, min, max) {
+  //pure: doesn't change any number, and always returns the same output for the same input
   return Math.min(Math.max(n, min), max);
 }
 
 //console.log(clamp(14,0,10));
 
 export function formatPKR(Paisa) {
+  //pure: doesn't change the argument itself, and always returns the same output for the same input
   const formatter = new Intl.NumberFormat('en-PK', {
     style: 'currency',
     currency: 'PKR',
@@ -60,11 +64,12 @@ export function formatPKR(Paisa) {
 //console.log(formatPKR(500000000));
 
 export function capitalizeWords(text) {
+  //pure: doesn't change the argument itself, and always returns the same output for the same input
   let res = text.replace(/\w\S*/g, (word) => {
     let left = ['a', 'the', 'an', 'of', 'at', 'is', 'am', 'are'];
     if (!left.includes(word.toLowerCase())) {
       return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
-    } 
+    }
     return word.toLowerCase();
   });
   if (res.length > 0) {
@@ -76,6 +81,7 @@ export function capitalizeWords(text) {
 //console.log(capitalizeWords('loRD oF THE riNgs'));
 
 export function isPalindrome(text) {
+  //pure: doesn't change the argument itself, and always returns the same output for the same input
   text = text.replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
   for (let i = 0; i <= text.length / 2; i++) {
     if (text[i] != text.at(-1 * (i + 1))) {
