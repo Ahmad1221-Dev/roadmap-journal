@@ -40,3 +40,9 @@
 
 - console.log(null ?? 'default', 0 ?? 'default', 0 || 'default'); //default 0 default
 - console.log(10 > 9 > 0); //true
+
+## Session 7: Lesson 3.2 - Control Flow and Functions
+
+- **What I Built:** Implemented and exported `isPrime`, `fizzBuzz`, `clamp`, `formatPKR`, `capitalizeWords`, and `isPalindrome` in `lesson-3-2/utils.mjs` and verified them with `node:test` and `node:assert/strict` in `utils.test.mjs`.
+- **What confused me:** Forgetting to `import` functions into the test file, hitting a non-breaking space (`\u00A0`) in `Intl.NumberFormat` output, and handling empty strings in `capitalizeWords`.
+- **What I'll do next:** Move into Lesson 3.3 (scope, closures, and the call stack) and build the closure toolkit.

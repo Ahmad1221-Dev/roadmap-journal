@@ -64,3 +64,13 @@ Tracking my journey to becoming a full-stack web developer through Phase 1.
 - Used **Intl.formatNumber()** to properly format my currency.
 - Made sure that the leftover money and floating points are taken care of by using **Modulus %** operator.
 - Handled edge case like **0 people** by using ternary operator.
+
+### Lesson 3.2 — Control Flow, Functions & Testing (`utils.mjs`)
+
+- Built a set of pure utility functions in `lesson-3-2/utils.mjs` using ES module exports (`.mjs`) and tested them with Node's built-in test runner (`node --test` and `node:assert/strict`):
+- **`isPrime(n)`**: Checks primality using early guards for non-integers and numbers `< 2`, plus trial division with a `6k ± 1` step.
+- **`fizzBuzz(n)`**: Returns an array sequence from `1` to `n` replacing multiples of 3, 5, and both with `'Fizz'`, `'Buzz'`, and `'FizzBuzz'`.
+- **`clamp(n, min, max)`**: Constrains a number within `[min, max]` bounds.
+- **`formatPKR(paisa)`**: Formats integer paisa amounts into `en-PK` currency strings (normalizing non-breaking spaces so strict assertions stay predictable).
+- **`capitalizeWords(text)`**: Capitalizes words while keeping minor words lowercase after the lead word and guarding empty strings.
+- **`isPalindrome(text)`**: Checks palindromes after stripping non-alphanumeric characters and normalizing case.
