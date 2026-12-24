@@ -95,3 +95,27 @@ function debounce(fn, ms){
 // delayer('A');
 // delayer('B');
 // delayer('C'); // Only 'C' will be logged after 1 second
+
+
+
+//fix--------------------------------------------------
+// for (var i = 0; i < 3; i++) {
+//   setTimeout(() => console.log(i), 0);
+// }
+
+
+//fix 1; let
+//-----------------------------------------------------
+// for (let i = 0; i < 3; i++) {
+//   setTimeout(() => console.log(i), 0);
+// }
+
+
+//fix 2; closure
+//-----------------------------------------------------
+// for (var i = 0; i < 3; i++) {
+//     function closure(value) {
+//         setTimeout(() => console.log(value), 0);
+//     }
+//     closure(i);
+// }
