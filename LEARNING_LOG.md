@@ -46,3 +46,11 @@
 - **What I Built:** Implemented and exported `isPrime`, `fizzBuzz`, `clamp`, `formatPKR`, `capitalizeWords`, and `isPalindrome` in `lesson-3-2/utils.mjs` and verified them with `node:test` and `node:assert/strict` in `utils.test.mjs`.
 - **What confused me:** Forgetting to `import` functions into the test file, hitting a non-breaking space (`\u00A0`) in `Intl.NumberFormat` output, and handling empty strings in `capitalizeWords`.
 - **What I'll do next:** Move into Lesson 3.3 (scope, closures, and the call stack) and build the closure toolkit.
+
+## Session 8: Lesson 3.3 - Closures and Scoping
+
+## Session 8: Lesson 3.3 - Closures and Scoping
+
+- **What I Built:** Implemented `createCounter`, `once`, `memoize`, and `debounce` in my toolkit, plus two fixes for the `var` loop bug (`let` block scoping and a per-iteration closure wrapper). Used lexical scoping and closure state to retain values across calls, including a keyed cache in `memoize`.
+- **What confused me:** The two-step invocation pattern—storing the returned inner function from the factory call and then calling that returned function with its own arguments—as well as how `timerId` cancellation works in `debounce`.
+- **What I'll do next:** Move into Lesson 3.4 (Arrays and Array Methods) and build the store sales analyzer using chained array methods.

@@ -74,3 +74,11 @@ Tracking my journey to becoming a full-stack web developer through Phase 1.
 - **`formatPKR(paisa)`**: Formats integer paisa amounts into `en-PK` currency strings (normalizing non-breaking spaces so strict assertions stay predictable).
 - **`capitalizeWords(text)`**: Capitalizes words while keeping minor words lowercase after the lead word and guarding empty strings.
 - **`isPalindrome(text)`**: Checks palindromes after stripping non-alphanumeric characters and normalizing case.
+
+### Lesson 3.3: Scope, Closures, and the Call Stack
+
+- `createCounter()` — factory returning an incrementer with private closure state.
+- `once(fn)` — executes `fn` on the first call only and returns the saved result afterward.
+- `memoize(fn)` — caches return values by `JSON.stringify(args)` and skips recomputation on hits.
+- `debounce(fn, ms)` — resets a closure-stored `timerId` so `fn` runs only after `ms` of quiet time.
+- Loop fixes — resolved the `var` + `setTimeout` stale-closure bug using `let` and a per-iteration closure helper.
